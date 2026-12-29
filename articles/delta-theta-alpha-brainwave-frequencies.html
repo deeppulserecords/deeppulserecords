@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1212"><meta name="description" content="A grounded introduction to EEG frequency bands, their common research associations and the limits of interpreting brain activity through labels.">
+<meta property="og:type" content="article"><meta property="og:title" content="Understanding Delta, Theta and Alpha Brainwave Frequencies | Inside DeepPulse"><meta property="og:description" content="A grounded introduction to EEG frequency bands, their common research associations and the limits of interpreting brain activity through labels.">
+<title>Understanding Delta, Theta and Alpha Brainwave Frequencies | Inside DeepPulse</title>
+<style>
+:root{--bg:#0b1212;--panel:#111a19;--ink:#f0e9dd;--muted:#b9b6ad;--gold:#d8c2a2;--line:rgba(232,220,201,.18);--serif:Georgia,'Times New Roman',serif;--sans:Arial,Helvetica,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+header{height:82px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
+.brand{font:600 15px Inter,system-ui,sans-serif;letter-spacing:.025em}.nav{display:flex;gap:26px;font-size:12px;color:#ddd7cd}
+.hero{padding:105px 0 82px;background:radial-gradient(ellipse at 80% 10%,rgba(208,177,142,.22),transparent 36%),linear-gradient(120deg,#0b1212,#1b2926 75%,#353b36);border-bottom:1px solid var(--line)}
+.eyebrow{font-size:10px;letter-spacing:.28em;color:var(--gold);text-transform:uppercase}.hero h1{font:clamp(48px,7vw,82px)/.98 var(--serif);font-weight:400;letter-spacing:-.045em;max-width:820px;margin:22px 0}.hero p{font:19px/1.6 var(--serif);color:#d0cbc1;max-width:680px}
+main{padding:70px 0}.section-title{font:42px/1.05 var(--serif);font-weight:400;margin:12px 0 16px}.lead{color:var(--muted);max-width:720px;font:18px/1.7 var(--serif)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:38px}.card{padding:26px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(218,194,162,.07),rgba(255,255,255,.012));min-height:220px;display:flex;flex-direction:column;justify-content:space-between;transition:.2s}.card:hover{border-color:var(--gold);transform:translateY(-2px)}.card .tag{font-size:9px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}.card h2{font:29px/1.13 var(--serif);font-weight:400;margin:18px 0 10px}.card p{font-size:13px;line-height:1.65;color:var(--muted);margin:0 0 20px}.read{font-size:10px;letter-spacing:.12em;text-transform:uppercase;border-bottom:1px solid var(--gold);padding-bottom:7px;align-self:flex-start}
+.article-hero{padding:86px 0 55px;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 85% 10%,rgba(208,177,142,.17),transparent 34%),#101917}.article-hero h1{font:clamp(42px,6vw,72px)/1.02 var(--serif);font-weight:400;letter-spacing:-.04em;max-width:900px;margin:20px 0}.dek{font:20px/1.6 var(--serif);color:#c9c4ba;max-width:760px}.meta{font-size:10px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;margin-top:24px}
+.article-layout{display:grid;grid-template-columns:minmax(0,760px) 230px;gap:70px;align-items:start}.article{font-size:16px;line-height:1.85;color:#e3ded4}.article h2{font:34px/1.12 var(--serif);font-weight:400;color:var(--ink);margin:52px 0 17px}.article h3{font:24px/1.2 var(--serif);font-weight:400;margin:32px 0 12px}.article p{margin:0 0 20px}.article ul{padding-left:22px;margin:0 0 24px}.article li{margin:8px 0}.article a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}.callout{border-left:2px solid var(--gold);padding:17px 22px;margin:30px 0;background:rgba(218,194,162,.06);color:#e9e1d5}.toc{position:sticky;top:24px;border-left:1px solid var(--line);padding-left:20px;font-size:12px;color:var(--muted)}.toc strong{display:block;color:var(--gold);font-size:9px;letter-spacing:.2em;margin-bottom:12px}.toc a{display:block;margin:10px 0}.faq{border-top:1px solid var(--line);margin-top:55px;padding-top:20px}.faq h3{font:22px var(--serif)}.sources{border-top:1px solid var(--line);margin-top:55px;padding-top:24px;font-size:13px;color:var(--muted)}.sources li{margin:12px 0}.related{margin-top:60px;padding:26px;border:1px solid var(--line)}.related h3{margin-top:0;font:25px var(--serif)}footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:800px){.grid{grid-template-columns:1fr}.article-layout{grid-template-columns:1fr;gap:30px}.toc{position:static;order:-1;border-left:0;border-bottom:1px solid var(--line);padding:0 0 14px}.nav{gap:14px}.hero{padding:78px 0 62px}.article-hero{padding:65px 0 42px}.article h2{font-size:29px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Understanding Delta, Theta and Alpha Brainwave Frequencies", "description": "A grounded introduction to EEG frequency bands, their common research associations and the limits of interpreting brain activity through labels.", "author": {"@type": "Organization", "name": "Inside DeepPulse"}, "publisher": {"@type": "Organization", "name": "DeepPulse Records", "url": "https://deeppulserecords.github.io/deeppulse-records-website/"}, "mainEntityOfPage": "https://deeppulserecords.github.io/deeppulse-records-website/articles/delta-theta-alpha-brainwave-frequencies.html", "inLanguage": "en"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What frequency is delta?", "acceptedAnswer": {"@type": "Answer", "text": "Common conventions place delta roughly below 4 Hz, although exact boundaries differ across studies."}}, {"@type": "Question", "name": "Does alpha mean the brain is relaxed?", "acceptedAnswer": {"@type": "Answer", "text": "Alpha activity is often associated with relaxed wakefulness, especially with eyes closed, but it is not a simple measure of relaxation."}}, {"@type": "Question", "name": "Can music make the brain produce theta waves?", "acceptedAnswer": {"@type": "Answer", "text": "Music can influence attention and arousal, but a specific audio frequency does not guarantee a corresponding EEG state."}}, {"@type": "Question", "name": "Are brainwave bands the same for everyone?", "acceptedAnswer": {"@type": "Answer", "text": "No. Frequency patterns and their interpretation vary with age, individual differences, recording methods and context."}}]}</script>
+<style>
+.cookie-banner{position:fixed;z-index:1000;left:22px;bottom:22px;width:min(590px,calc(100% - 44px));padding:24px 25px;background:#111a19;border:1px solid rgba(232,220,201,.28);box-shadow:0 18px 55px rgba(0,0,0,.38);display:flex;gap:24px;align-items:flex-end;color:#f0e9dd}
+.cookie-banner[hidden],.cookie-details[hidden]{display:none}.cookie-copy{flex:1;min-width:0}.cookie-eyebrow{font-size:9px;letter-spacing:.24em;color:#d8c2a2}
+.cookie-copy h2{font:25px/1.1 Georgia,serif;font-weight:400;margin:9px 0}.cookie-copy p{font:12px/1.6 Arial,sans-serif;color:#c5c1b8;margin:0 0 8px}
+.cookie-copy p strong{color:#f0e9dd;font-weight:600}.cookie-text-button{padding:0;border:0;border-bottom:1px solid #d8c2a2;background:none;color:#d8c2a2;font-size:11px;cursor:pointer}
+.cookie-details{margin-top:12px}.cookie-actions{display:flex;flex-direction:column;gap:8px;flex-shrink:0}
+.cookie-button{min-width:132px;padding:12px 14px;font-size:10px;letter-spacing:.04em;cursor:pointer;border:1px solid #d8c2a2}
+.cookie-primary{background:#d8c2a2;color:#111715}.cookie-secondary{background:transparent;color:#f0e9dd}
+.cookie-settings-link{border:0;background:none;color:inherit;font:inherit;cursor:pointer;padding:0}.cookie-settings-link:hover{color:#d8c2a2}
+@media(max-width:650px){.cookie-banner{left:12px;bottom:12px;width:calc(100% - 24px);padding:19px;display:block}.cookie-actions{flex-direction:row;margin-top:16px}.cookie-button{flex:1;min-width:0;padding:12px 8px}.cookie-copy h2{font-size:22px}}
+</style>
+<link rel="canonical" href="https://www.deeppulserecords.com/articles/delta-theta-alpha-brainwave-frequencies.html">
+<meta property="og:url" content="https://www.deeppulserecords.com/articles/delta-theta-alpha-brainwave-frequencies.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Understanding Delta, Theta and Alpha Brainwave Frequencies", "description": "A grounded introduction to EEG frequency bands, their common research associations and the limits of interpreting brain activity through labels.", "author": {"@type": "Organization", "name": "Inside DeepPulse"}, "publisher": {"@type": "Organization", "name": "DeepPulse Records", "url": "https://www.deeppulserecords.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.deeppulserecords.com/articles/delta-theta-alpha-brainwave-frequencies.html"}, "url": "https://www.deeppulserecords.com/articles/delta-theta-alpha-brainwave-frequencies.html", "inLanguage": "en"}</script>
+</head><body>
+<header class="wrap"><a class="brand" href="../index.html">DeepPulse Records</a><nav class="nav"><a href="../index.html">Home</a><a href="../magazine.html">Inside</a><a href="../index.html#music">Music</a></nav></header>
+<section class="article-hero"><div class="wrap"><div class="eyebrow">SOUND &amp; NEUROSCIENCE · INSIDE DEEPPULSE</div><h1>Understanding Delta, Theta and Alpha Brainwave Frequencies</h1><p class="dek">A grounded introduction to EEG frequency bands, their common research associations and the limits of interpreting brain activity through labels.</p><div class="meta">INSIDE DEEPPULSE · EDITORIAL</div></div></section>
+<main class="wrap"><div class="article-layout"><article class="article">
+<div class="callout"><strong>In brief.</strong> Delta, theta and alpha are names commonly used for ranges of rhythmic electrical activity measured with electroencephalography (EEG). They are useful scientific descriptions, not simple labels for emotions, levels of consciousness or guaranteed mental states.</div>
+<h2 id="section-1">What EEG frequency bands describe</h2><p>EEG records voltage differences at the scalp that reflect summed electrical activity from populations of neurons. Researchers often describe recurring frequency ranges using conventional labels. The boundaries vary slightly between research traditions and analysis methods, so the numbers should be treated as approximate rather than universal natural divisions.
+
+A frequency band is a way to organise a complex signal. It does not mean that the whole brain operates at one frequency, nor that a single band has one exclusive function.</p><h2 id="section-2">Delta: commonly associated with deep non-REM sleep</h2><p>Delta activity is often discussed in relation to slow-wave sleep, particularly during deeper stages of non-rapid eye movement sleep. Slow oscillations and delta-range activity are important features of sleep EEG, but sleep architecture involves multiple interacting patterns and changes across the night.
+
+It would be inaccurate to say that listening to a delta-frequency sound automatically produces deep sleep. The presence of a frequency in an audio track does not establish that the brain has entered a matching sleep stage.</p><h2 id="section-3">Theta: a varied pattern across states and tasks</h2><p>Theta activity has been studied in contexts including memory, navigation, attention and drowsiness. Its meaning depends on where it is measured, the task being performed, the person's state and the analysis method. Different theta rhythms can arise from different neural systems.
+
+For that reason, a label such as “theta music” is a description of a sound design choice or an intended listening association, not proof that the listener's brain has shifted into a particular state.</p><h2 id="section-4">Alpha: attention, inhibition and relaxed wakefulness</h2><p>Alpha activity is often prominent when a person is awake with eyes closed and can change with attention and sensory processing. Research has linked alpha rhythms to functional inhibition and the regulation of information processing, although the interpretation is more nuanced than “alpha equals relaxation.”
+
+The same frequency range can appear in different contexts. A measurement needs to be interpreted alongside behaviour, task demands, location on the scalp and other physiological signals.</p><h2 id="section-5">Why frequency labels need context</h2><p>EEG bands overlap, vary between individuals and are influenced by age, task, alertness, electrode placement and analytical choices. A frequency is not a direct readout of a person's mood or a clinical diagnosis.
+
+In audio marketing, terms such as delta, theta and alpha are often used to describe intended sound environments. They should not be confused with verified neural effects. To establish those effects, researchers need controlled studies with appropriate EEG methods and transparent reporting.</p>
+<div class="faq"><div class="eyebrow">COMMON QUESTIONS</div><h2>Frequently Asked Questions</h2><h3>What frequency is delta?</h3><p>Common conventions place delta roughly below 4 Hz, although exact boundaries differ across studies.</p><h3>Does alpha mean the brain is relaxed?</h3><p>Alpha activity is often associated with relaxed wakefulness, especially with eyes closed, but it is not a simple measure of relaxation.</p><h3>Can music make the brain produce theta waves?</h3><p>Music can influence attention and arousal, but a specific audio frequency does not guarantee a corresponding EEG state.</p><h3>Are brainwave bands the same for everyone?</h3><p>No. Frequency patterns and their interpretation vary with age, individual differences, recording methods and context.</p></div>
+<div class="sources"><div class="eyebrow">REFERENCES & FURTHER READING</div><h2>Research sources</h2><ol><li>Ingendoh, Posny &amp; Heine (2023), systematic review of binaural beat stimulation and brain oscillatory activity. <a href="https://doi.org/10.1371/journal.pone.0286023" target="_blank" rel="noopener">View publication</a></li><li>Klimesch (1999), EEG alpha and theta oscillations reflect cognitive and memory performance. <a href="https://doi.org/10.1016/S0166-2236(98)01356-3" target="_blank" rel="noopener">View publication</a></li></ol></div>
+<div class="related"><h3>Continue exploring Inside DeepPulse</h3><p>Discover more perspectives on music, sound science, sleep, meditation and the listening experience.</p><a class="read" href="../magazine.html">Explore all articles</a></div>
+</article><aside class="toc"><strong>IN THIS ARTICLE</strong><a href="#section-1">What EEG frequency bands describe</a><a href="#section-2">Delta: commonly associated with deep non-REM sleep</a><a href="#section-3">Theta: a varied pattern across states and tasks</a><a href="#section-4">Alpha: attention, inhibition and relaxed wakefulness</a><a href="#section-5">Why frequency labels need context</a><a href="#section-1">Back to beginning</a></aside></div></main>
+<footer><div class="wrap footer-inner"><span>© 2026 DeepPulse Records. Made with care.</span><span><a href="https://www.instagram.com/deeppulserecords/">Instagram</a> · <a href="mailto:deeppulselabel@gmail.com">Contact</a></span></div><button class="cookie-settings-link" type="button" data-cookie-settings>Cookie settings</button></footer>
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie preferences" hidden>
+  <div class="cookie-copy">
+    <span class="cookie-eyebrow">YOUR PRIVACY</span>
+    <h2>Cookie preferences</h2>
+    <p>We use essential browser storage to remember your preferences. Optional analytics and marketing cookies are not enabled unless you choose to allow them.</p>
+    <button class="cookie-text-button" type="button" id="cookie-details-toggle" aria-expanded="false">More information</button>
+    <div class="cookie-details" id="cookie-details" hidden>
+      <p><strong>Essential storage</strong> remembers your choice and is always active. <strong>Analytics</strong> can help us understand how visitors use the website. <strong>Marketing</strong> can be used to measure campaigns. Optional categories remain off unless you consent.</p>
+      <p>You can change your choice at any time using “Cookie settings” in the footer.</p>
+    </div>
+  </div>
+  <div class="cookie-actions">
+    <button type="button" class="cookie-button cookie-secondary" id="cookie-reject">Reject optional</button>
+    <button type="button" class="cookie-button cookie-primary" id="cookie-accept">Accept all</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  const key = "deeppulse-cookie-consent-v1";
+  const banner = document.getElementById("cookie-banner");
+  if (!banner) return;
+  if (!localStorage.getItem(key)) banner.hidden = false;
+  function saveConsent(value) {
+    localStorage.setItem(key, JSON.stringify({
+      choice: value, essential: true,
+      analytics: value === "all", marketing: value === "all",
+      updatedAt: new Date().toISOString()
+    }));
+    banner.hidden = true;
+  }
+  document.getElementById("cookie-accept").addEventListener("click", () => saveConsent("all"));
+  document.getElementById("cookie-reject").addEventListener("click", () => saveConsent("essential"));
+  const toggle = document.getElementById("cookie-details-toggle");
+  const details = document.getElementById("cookie-details");
+  toggle.addEventListener("click", () => {
+    const open = details.hidden;
+    details.hidden = !open;
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.textContent = open ? "Less information" : "More information";
+  });
+  document.querySelectorAll("[data-cookie-settings]").forEach(button => {
+    button.addEventListener("click", () => { banner.hidden = false; });
+  });
+})();
+</script>
+
+</body></html>

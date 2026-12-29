@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1212"><meta name="description" content="DeepPulse Records. Music for every state of mind. Explore sound, sleep, meditation and wellness.">
+<title>DeepPulse Records — Music for every state of mind</title>
+<style>
+:root{--bg:#0b1212;--panel:#111a19;--ink:#f0e9dd;--muted:#b9b6ad;--gold:#d8c2a2;--line:rgba(232,220,201,.18);--serif:Georgia,'Times New Roman',serif;--sans:Arial,Helvetica,sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:400}a{color:inherit;text-decoration:none}.wrap{width:min(1240px,calc(100% - 9vw));margin:auto}.topbar{height:88px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.07);position:absolute;top:0;left:0;right:0;z-index:2}.brand{display:flex;align-items:center;gap:0;letter-spacing:.025em;font-size:16px;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-weight:600}.mark{display:none}.mark i{display:block;width:1px;background:var(--gold);height:18px}.mark i:nth-child(2){height:30px}.mark i:nth-child(3){height:24px}.mark i:nth-child(4){height:13px}.brand small{display:none}.nav{display:flex;gap:36px;align-items:center;font-size:13px;color:#e8e4dc}.nav a{padding:10px 0;transition:color .2s}.nav a:hover{color:var(--gold)}.menu{display:none;background:none;border:1px solid var(--line);color:var(--ink);padding:9px 12px}.hero{min-height:690px;display:flex;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 75% 30%,rgba(208,177,142,.35),transparent 25%),radial-gradient(ellipse at 85% 50%,rgba(90,105,99,.48),transparent 40%),linear-gradient(110deg,#091111 0%,#14201f 42%,#353b36 72%,#7d7568 100%)}.hero:before{content:"";position:absolute;inset:30% -5% 0;background:linear-gradient(170deg,transparent 0 23%,rgba(13,25,24,.55) 24% 29%,transparent 30%),linear-gradient(158deg,transparent 0 34%,#182522 35% 45%,transparent 46%),linear-gradient(13deg,#091211 0 30%,#1a2926 31% 49%,transparent 50%);filter:blur(1px);opacity:.9}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,13,13,.94),rgba(5,13,13,.62) 43%,rgba(5,13,13,.08)),linear-gradient(0deg,#0b1212 0%,transparent 22%)}.hero-inner{position:relative;z-index:1;padding-top:95px;max-width:660px}.eyebrow{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}h1,h2,h3,p{margin-top:0}h1{font:clamp(54px,7vw,91px)/.98 var(--serif);font-weight:400;letter-spacing:-.045em;max-width:650px;margin:22px 0}.purpose{font-size:14px;letter-spacing:.32em;margin:28px 0 18px}.care{font:italic 22px var(--serif);color:#e1d7c9;margin-bottom:22px}.categories{font:19px var(--serif);color:#e5ded2;margin-bottom:36px}.actions{display:flex;gap:16px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:25px;padding:15px 22px;border:1px solid var(--gold);font-size:12px;letter-spacing:.02em;transition:.2s}.btn.primary{background:var(--gold);color:#111715}.btn:hover{transform:translateY(-2px);background:#eee0cb;color:#111715}.pillars{border-bottom:1px solid var(--line);background:#0d1514}.pillar-grid{display:grid;grid-template-columns:repeat(3,1fr);padding:34px 0}.pillar{display:flex;align-items:center;gap:24px;padding:0 32px;border-right:1px solid var(--line)}.pillar:first-child{padding-left:12px}.pillar:last-child{border:0}.symbol{font:40px var(--serif);color:var(--gold);width:45px;text-align:center}.pillar h3{font:23px var(--serif);font-weight:400;margin:0 0 7px}.pillar p{font-size:12px;line-height:1.6;color:var(--muted);margin:0;max-width:220px}.section{padding:92px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px}.section h2{font:clamp(38px,5vw,57px)/1.04 var(--serif);font-weight:400;letter-spacing:-.035em;margin:14px 0 12px}.intro{color:var(--muted);font:17px/1.6 var(--serif);max-width:550px;margin:0}.text-link{font-size:12px;letter-spacing:.04em;border-bottom:1px solid var(--gold);padding:0 0 9px;white-space:nowrap}.hero-note{font:18px/1.55 var(--serif);color:#d0cbc1;max-width:470px;margin:0 0 28px}.music-discovery{padding:76px 0 82px;background:#101917;border-bottom:1px solid var(--line)}.music-intro{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:32px}.music-intro h2{font:clamp(38px,5vw,57px)/1.04 var(--serif);font-weight:400;letter-spacing:-.035em;margin:14px 0 12px}.music-intro p{font:17px/1.6 var(--serif);color:var(--muted);max-width:520px;margin:0}.platform-links{display:grid;grid-template-columns:1fr 1fr;gap:18px}.platform-card{min-height:190px;padding:28px 30px;border:1px solid var(--line);background:linear-gradient(135deg,rgba(218,194,162,.09),rgba(255,255,255,.015));display:flex;flex-direction:column;justify-content:space-between;transition:.25s}.platform-card:hover{border-color:var(--gold);transform:translateY(-3px)}.platform-card .platform-name{font:30px var(--serif)}.platform-card .platform-kicker{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}.platform-card .platform-cta{font-size:12px;letter-spacing:.04em}.platform-card .platform-cta span{font-size:18px;margin-left:10px;color:var(--gold)}.magazine-entry{margin-top:30px;padding:25px 0 0;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:24px}.magazine-entry h3{font:27px var(--serif);font-weight:400;margin:8px 0}.magazine-entry p{font:15px/1.5 var(--serif);color:var(--muted);margin:0;max-width:520px}.magazine-entry .text-link{flex-shrink:0}@media(max-width:800px){.magazine-entry{align-items:flex-start;flex-direction:column;gap:18px}}
+.music-categories{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}.music-category{padding:22px 24px;background:#0b1212;border:1px solid rgba(232,220,201,.12)}.music-category h3{font:25px var(--serif);font-weight:400;margin:0 0 8px}.music-category p{font-size:12px;line-height:1.6;color:var(--muted);margin:0}.music-category small{display:block;color:var(--gold);font-size:9px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:12px}
+.magazine{background:#0b1212}.mag-grid{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:22px}.story{min-width:0}.story-art{height:220px;position:relative;overflow:hidden;margin-bottom:19px;background:#1a2422}.story-art:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.24),transparent 60%)}.art-sleep{background:radial-gradient(ellipse at 30% 25%,#bca58b 0,transparent 38%),linear-gradient(145deg,#665747,#262b27 60%,#111918)}.art-sleep:before{content:"";position:absolute;left:-10%;right:-10%;bottom:18%;height:34%;background:linear-gradient(8deg,#d2bda1,#665c50 45%,#282d29);transform:skewY(-7deg);filter:blur(8px)}.art-science{background:radial-gradient(ellipse at 50% 50%,rgba(111,157,157,.42),transparent 42%),linear-gradient(135deg,#0b151a,#1e3336 55%,#090f13)}.art-science:before{content:"";position:absolute;left:-10%;right:-10%;top:38%;height:60px;border-top:2px solid rgba(206,220,213,.75);border-radius:50%;transform:rotate(-10deg);box-shadow:0 12px 25px rgba(140,193,186,.18),0 -12px 25px rgba(140,193,186,.12)}.art-meditation{background:linear-gradient(180deg,#b99c83,#6f7770 48%,#263332 49%,#101918)}.art-meditation:before{content:"";position:absolute;width:90px;height:35px;border-radius:50%;background:#293331;bottom:25%;left:44%;box-shadow:0 10px 22px #111}.story-tag{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}.story h3{font:27px/1.1 var(--serif);font-weight:400;margin:9px 0}.story p{font-size:13px;line-height:1.65;color:var(--muted);max-width:340px;margin:0 0 16px}.read{font-size:11px;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:7px}.licensing{background:#111b19;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:88px 0}.license-copy{width:min(1240px,calc(100% - 9vw));margin:0 auto;padding:0;max-width:760px}.license-copy h2{max-width:680px}.license-copy p{font:18px/1.65 var(--serif);color:#c9c4ba;max-width:460px;margin:20px 0 30px}.closing{min-height:300px;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,#0b1212 0%,rgba(11,18,18,.82) 48%,rgba(11,18,18,.18)),radial-gradient(ellipse at 85% 80%,#55534a,transparent 42%),#111918}.closing:after{content:"";position:absolute;right:-5%;bottom:-35%;width:58%;height:85%;background:repeating-linear-gradient(78deg,transparent 0 23px,rgba(220,210,190,.18) 24px 27px,transparent 28px 43px);transform:perspective(400px) rotateX(38deg);filter:blur(1px);opacity:.6}.closing-inner{position:relative;z-index:1;padding:70px 0}.closing h2{font:clamp(37px,5vw,58px)/1.06 var(--serif);font-weight:400;max-width:520px;margin:14px 0 26px}.footer{border-top:1px solid var(--line);padding:32px 0;color:#a8a69e;font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-links{display:flex;gap:22px}.footer a:hover{color:var(--gold)}
+@media(max-width:800px){.wrap{width:min(100% - 40px,620px)}.topbar{height:74px}.nav{display:none}.menu{display:block}.hero{min-height:650px;background-position:center}.hero-inner{padding-top:90px}.pillar-grid{grid-template-columns:1fr;padding:12px 0}.pillar{padding:20px 4px!important;border-right:0;border-bottom:1px solid var(--line)}.pillar:last-child{border:0}.section{padding:68px 0}.section-head{display:block}.section-head .text-link{display:inline-block;margin-top:24px}.platform-links,.music-categories{grid-template-columns:1fr}.music-intro{display:block}.music-intro>.eyebrow{display:none}.mag-grid{grid-template-columns:1fr;gap:34px}.story-art{height:230px}.licensing{grid-template-columns:1fr}.license-art{min-height:260px}.license-copy{padding:48px 25px 58px}.closing:after{width:90%;opacity:.3}.purpose{font-size:11px;letter-spacing:.24em}.brand{font-size:13px}}@media(min-width:801px) and (max-width:1050px){.music-categories{gap:12px}.music-category{padding:18px}
+.nav{gap:20px}.mag-grid{gap:15px}.story-art{height:180px}}
+.magazine-feature{background:#111a19;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:100px 0}.magazine-feature-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:end;gap:50px}.magazine-feature h2{font:clamp(54px,8vw,100px)/.94 var(--serif);font-weight:400;letter-spacing:-.05em;margin:28px 0 0}.magazine-feature h2 em{color:var(--gold);font-weight:400}.magazine-feature-copy{padding-bottom:8px}.magazine-feature-copy p{font:21px/1.55 var(--serif);color:#c9c4ba;max-width:440px;margin:0 0 30px}@media(max-width:800px){.magazine-feature{padding:72px 0}.magazine-feature-grid{grid-template-columns:1fr;gap:25px}.magazine-feature h2{font-size:64px}.magazine-feature-copy p{font-size:18px}}
+
+.placements{background:#0d1514;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.placement-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.placement-card{min-height:170px;padding:22px 24px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(218,194,162,.08),rgba(255,255,255,.012));display:flex;flex-direction:column;justify-content:space-between}
+.placement-top{display:flex;justify-content:space-between;gap:12px;align-items:center}
+.placement-platform{font-size:10px;letter-spacing:.2em;color:var(--gold)}
+.placement-type{font-size:9px;letter-spacing:.13em;color:#a8aaa2}
+.placement-card h3{font:600 21px/1.25 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:-.025em;margin:26px 0 7px}
+.placement-card p{font-size:12px;color:var(--muted);margin:0}.radio-names{list-style:disc;padding:0 0 0 22px;margin:20px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:12px 20px}.radio-names li{font:500 17px/1.35 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:-.01em;color:var(--ink)}.pandora-list-card{grid-column:span 2}@media(max-width:800px){.pandora-list-card{grid-column:auto}.radio-names{grid-template-columns:1fr 1fr}}
+.placement-links{display:flex;gap:28px;margin-top:30px}
+@media(max-width:800px){.placement-grid{grid-template-columns:1fr}.placement-card{min-height:145px}.placement-links{flex-wrap:wrap}}
+
+</style>
+<style>
+.cookie-banner{position:fixed;z-index:1000;left:22px;bottom:22px;width:min(590px,calc(100% - 44px));padding:24px 25px;background:#111a19;border:1px solid rgba(232,220,201,.28);box-shadow:0 18px 55px rgba(0,0,0,.38);display:flex;gap:24px;align-items:flex-end;color:#f0e9dd}
+.cookie-banner[hidden],.cookie-details[hidden]{display:none}.cookie-copy{flex:1;min-width:0}.cookie-eyebrow{font-size:9px;letter-spacing:.24em;color:#d8c2a2}
+.cookie-copy h2{font:25px/1.1 Georgia,serif;font-weight:400;margin:9px 0}.cookie-copy p{font:12px/1.6 Arial,sans-serif;color:#c5c1b8;margin:0 0 8px}
+.cookie-copy p strong{color:#f0e9dd;font-weight:600}.cookie-text-button{padding:0;border:0;border-bottom:1px solid #d8c2a2;background:none;color:#d8c2a2;font-size:11px;cursor:pointer}
+.cookie-details{margin-top:12px}.cookie-actions{display:flex;flex-direction:column;gap:8px;flex-shrink:0}
+.cookie-button{min-width:132px;padding:12px 14px;font-size:10px;letter-spacing:.04em;cursor:pointer;border:1px solid #d8c2a2}
+.cookie-primary{background:#d8c2a2;color:#111715}.cookie-secondary{background:transparent;color:#f0e9dd}
+.cookie-settings-link{border:0;background:none;color:inherit;font:inherit;cursor:pointer;padding:0}.cookie-settings-link:hover{color:#d8c2a2}
+@media(max-width:650px){.cookie-banner{left:12px;bottom:12px;width:calc(100% - 24px);padding:19px;display:block}.cookie-actions{flex-direction:row;margin-top:16px}.cookie-button{flex:1;min-width:0;padding:12px 8px}.cookie-copy h2{font-size:22px}}
+</style>
+<link rel="canonical" href="https://www.deeppulserecords.com/">
+<meta property="og:url" content="https://www.deeppulserecords.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DeepPulse Records">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "DeepPulse Records", "url": "https://www.deeppulserecords.com/", "sameAs": ["https://www.instagram.com/deeppulserecords/", "https://open.spotify.com/user/31j7eykltzoicjjcugkjy72cug5u?si=a11cc0213b9f4903", "https://pandora.app.link/7jPryGDkY2b"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "DeepPulse Records", "url": "https://www.deeppulserecords.com/", "inLanguage": "en"}</script>
+</head>
+<body>
+<header class="topbar wrap"><a class="brand" href="#home" aria-label="DeepPulse Records home">DeepPulse Records</a><nav class="nav"><a href="#home">Home</a><a href="#music">Music</a><a href="#placements">Placements</a><a href="#inside">Inside</a><a href="#contact">Contact</a></nav><button class="menu" onclick="document.querySelector('.nav').style.display=document.querySelector('.nav').style.display==='flex'?'none':'flex'">Menu</button></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-inner"><div class="eyebrow">SLEEP · MEDITATION · WELLNESS</div><h1>Music for every<br>state of mind.</h1><div class="purpose">SOUND, WITH PURPOSE.</div><div class="care">Made with care.</div><p class="hero-note">Discover the DeepPulse sound across our music catalogue and curated listening worlds.</p><div class="actions"><a class="btn primary" href="https://open.spotify.com/user/31j7eykltzoicjjcugkjy72cug5u?si=a11cc0213b9f4903" target="_blank" rel="noopener">Listen on Spotify</a><a class="btn" href="https://pandora.app.link/7jPryGDkY2b" target="_blank" rel="noopener">Listen on Pandora</a></div></div></section>
+<section class="pillars"><div class="wrap pillar-grid"><article class="pillar"><div class="symbol">☾</div><div><h3>Sleep</h3><p>Soundscapes for rest, relaxation and deeper sleep.</p></div></article><article class="pillar"><div class="symbol">◯</div><div><h3>Meditation</h3><p>Music for focus, presence and inner balance.</p></div></article><article class="pillar"><div class="symbol">≋</div><div><h3>Wellness</h3><p>Ambient sound for calm spaces and everyday well-being.</p></div></article></div></section>
+<section class="music-discovery" id="music"><div class="wrap"><div class="music-intro"><div><div class="eyebrow">DISCOVER THE MUSIC</div><h2>Find your listening space.</h2><p>Explore DeepPulse music on the platforms where our sound lives. From sleep and meditation to wider wellness listening.</p></div><div class="eyebrow">LISTEN · FOLLOW · EXPLORE</div></div><div class="platform-links"><a class="platform-card" href="https://open.spotify.com/user/31j7eykltzoicjjcugkjy72cug5u?si=a11cc0213b9f4903" target="_blank" rel="noopener"><span class="platform-kicker">STREAMING PLATFORM</span><span class="platform-name">Spotify</span><span class="platform-cta">Explore DeepPulse on Spotify</span></a><a class="platform-card" href="https://pandora.app.link/7jPryGDkY2b" target="_blank" rel="noopener"><span class="platform-kicker">RADIO & STREAMING</span><span class="platform-name">Pandora</span><span class="platform-cta">Explore DeepPulse on Pandora</span></a></div></div></section>
+
+
+<section class="section magazine-feature" id="inside"><div class="wrap magazine-feature-inner"><div class="eyebrow">BEYOND THE MUSIC</div><div class="magazine-feature-grid"><div><h2>Inside<br><em>DeepPulse.</em></h2></div><div class="magazine-feature-copy"><p>Articles and insights on music, sound science, sleep, meditation and the role of sound in human experience.</p><a class="btn primary" href="magazine.html">Explore the Articles</a></div></div></div></section>
+
+<section class="placements section" id="placements">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">SELECTED PLAYLIST PLACEMENTS</div>
+        <h2>Our music, featured across platforms.</h2>
+        <p class="intro">A selection of playlist placements featuring music from the DeepPulse catalogue.</p>
+      </div>
+    </div>
+    <div class="placement-grid">
+      <article class="placement-card spotify-placement">
+        <div class="placement-top"><span class="placement-platform">SPOTIFY</span><span class="placement-type">PLAYLIST</span></div>
+        <h3>• Floating Through Space</h3>
+      </article>
+      <article class="placement-card pandora-placement pandora-list-card">
+        <div class="placement-top"><span class="placement-platform">PANDORA</span><span class="placement-type">RADIO</span></div>
+        <ul class="radio-names">
+          <li>SPA</li>
+          <li>New Age</li>
+          <li>Ambient</li>
+          <li>Yoga</li>
+        </ul>
+      </article>
+    </div>
+    <div class="placement-links"><a class="text-link" href="https://open.spotify.com/user/31j7eykltzoicjjcugkjy72cug5u?si=a11cc0213b9f4903" target="_blank" rel="noopener">Listen on Spotify</a><a class="text-link" href="https://pandora.app.link/7jPryGDkY2b" target="_blank" rel="noopener">Listen on Pandora</a></div>
+  </div>
+</section>
+
+
+<section class="closing" id="about"><div class="wrap closing-inner"><div class="eyebrow">A CONTINUING EXPLORATION</div><h2>Sound, creativity<br>and human experience.</h2><a class="btn primary" href="mailto:deeppulselabel@gmail.com?subject=Demo%20Submission&body=Hello%20DeepPulse%20Records%2C%0A%0AI%E2%80%99d%20like%20to%20submit%20my%20demo.%0A%0AArtist%20name%3A%0ATrack%20title%3A%0AStreaming%20link%3A%0A%0ABest%2C">Submit your demo</a></div></section>
+</main>
+<footer class="footer" id="contact"><div class="wrap footer-inner"><div>© 2026 DeepPulse Records. Made with care.</div><div class="footer-links"><a href="https://www.instagram.com/deeppulserecords/">Instagram</a><a href="mailto:deeppulselabel@gmail.com">Contact</a></div></div><button class="cookie-settings-link" type="button" data-cookie-settings>Cookie settings</button></footer>
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie preferences" hidden>
+  <div class="cookie-copy">
+    <span class="cookie-eyebrow">YOUR PRIVACY</span>
+    <h2>Cookie preferences</h2>
+    <p>We use essential browser storage to remember your preferences. Optional analytics and marketing cookies are not enabled unless you choose to allow them.</p>
+    <button class="cookie-text-button" type="button" id="cookie-details-toggle" aria-expanded="false">More information</button>
+    <div class="cookie-details" id="cookie-details" hidden>
+      <p><strong>Essential storage</strong> remembers your choice and is always active. <strong>Analytics</strong> can help us understand how visitors use the website. <strong>Marketing</strong> can be used to measure campaigns. Optional categories remain off unless you consent.</p>
+      <p>You can change your choice at any time using “Cookie settings” in the footer.</p>
+    </div>
+  </div>
+  <div class="cookie-actions">
+    <button type="button" class="cookie-button cookie-secondary" id="cookie-reject">Reject optional</button>
+    <button type="button" class="cookie-button cookie-primary" id="cookie-accept">Accept all</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  const key = "deeppulse-cookie-consent-v1";
+  const banner = document.getElementById("cookie-banner");
+  if (!banner) return;
+  if (!localStorage.getItem(key)) banner.hidden = false;
+  function saveConsent(value) {
+    localStorage.setItem(key, JSON.stringify({
+      choice: value, essential: true,
+      analytics: value === "all", marketing: value === "all",
+      updatedAt: new Date().toISOString()
+    }));
+    banner.hidden = true;
+  }
+  document.getElementById("cookie-accept").addEventListener("click", () => saveConsent("all"));
+  document.getElementById("cookie-reject").addEventListener("click", () => saveConsent("essential"));
+  const toggle = document.getElementById("cookie-details-toggle");
+  const details = document.getElementById("cookie-details");
+  toggle.addEventListener("click", () => {
+    const open = details.hidden;
+    details.hidden = !open;
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.textContent = open ? "Less information" : "More information";
+  });
+  document.querySelectorAll("[data-cookie-settings]").forEach(button => {
+    button.addEventListener("click", () => { banner.hidden = false; });
+  });
+})();
+</script>
+
+</body></html>
